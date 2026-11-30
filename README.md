@@ -5,6 +5,24 @@ CSV tables derived from the Civil War Sites Advisory Commission's assessment
 of battlefields. Running the build script recreates the database from the
 CSV files, and the test suite checks what lands in it.
 
+## Why this project exists
+
+When I was a social studies teacher, I often searched online for reliable,
+accurate resources to supplement my lessons. Finding them was a constant
+struggle. The resources I kept coming back to, such as the American
+Battlefield Trust and the *Reading Like a Historian* curriculum from Digital
+Inquiry Group, showed me what good historical materials could look like, and
+they made me want to make historical data more accessible to people beyond
+the classroom.
+
+This project applies that goal to the Civil War Sites Advisory Commission's
+assessment of Civil War battlefields. Cleaning and synthesizing that data
+also gave me a way to build the skills I needed for my career transition from
+teaching to GIS research, particularly in Python, SQL, and project
+organization. My first pass at the data was haphazard and could not be
+reproduced. This repository is the rebuilt version: a single build script,
+an explicit schema, and tests that check the results.
+
 ## Quick start
 
 ```bash
