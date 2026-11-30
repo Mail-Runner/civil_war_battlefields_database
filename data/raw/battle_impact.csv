@@ -1,0 +1,5 @@
+class_character,class_value,class_label,class_desc
+A,1,Decisive,Decisive influence on a campaign and a direct impact on the course of the war.
+B,2,Major,Direct and decisive influence on a campaign.
+C,3,Formative,Observable influence on the outcome of a campaign.
+D,4,Limited,Limited influence on the outcome of a campaign or operation but achieving or affecting important local objectives.

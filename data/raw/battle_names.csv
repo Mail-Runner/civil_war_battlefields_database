@@ -1,0 +1,723 @@
+battle_code,name_idx,name
+AL001,1,Day's Gap
+AL001,2,Sand Mountain
+AL002,1,Athens
+AL003,1,Mobile Bay
+AL003,2,Passing of Forts Morgan and Gaines
+AL004,1,Decatur
+AL005,1,Spanish Fort
+AL006,1,Fort Blakely
+AL007,1,Selma
+AR001,1,Pea Ridge
+AR001,2,Elkhorn Tavern
+AR002,1,Saint Charles
+AR003,1,Hill's Plantation
+AR003,2,Cache River
+AR003,3,Cotton Plant
+AR003,4,Round Hill
+AR004,1,Cane Hill
+AR004,2,Canehill
+AR004,3,Boston Mountains
+AR005,1,Prairie Grove
+AR005,2,Fayetteville
+AR006,1,Arkansas Post
+AR006,2,Fort Hindman
+AR007,1,Chalk Bluff
+AR008,1,Helena
+AR009,1,Devil's Backbone
+AR009,2,Backbone Mountain
+AR010,1,Bayou Fourche
+AR010,2,Little Rock
+AR011,1,Pine Bluff
+AR012,1,Elkin's Ferry
+AR012,2,Okolona
+AR013,1,Prairie D'Ane
+AR013,2,Gum Grove
+AR013,3,Moscow
+AR014,1,Poison Spring
+AR015,1,Marks' Mills
+AR016,1,Jenkins' Ferry
+AR017,1,Old River Lake
+AR017,2,Ditch Bayou
+AR017,3,Lake Chicot
+AR017,4,Lake Village
+AR017,5,Furlough
+AR017,6,Fish Bayou
+AR017,7,Grand Lake
+CO001,1,Sand Creek
+CO001,2,Chivington Massacre
+DC001,1,Fort Stevens
+DC001,2,Washington
+FL001,1,Santa Rosa Island
+FL002,1,Tampa
+FL002,2,Yankee Outrage at Tampa
+FL003,1,St. John's Bluff
+FL004,1,Fort Brooke
+FL005,1,Olustee
+FL005,2,Ocean Pond
+FL006,1,Natural Bridge
+GA001,1,Fort Pulaski
+GA002,1,First Fort McAllister
+GA003,1,Davis' Cross Roads
+GA003,2,Dug Gap
+GA004,1,Chickamauga
+GA005,1,Ringgold Gap
+GA005,2,Taylor's Ridge
+GA006,1,First Dalton
+GA007,1,Rocky Face Ridge
+GA007,2,Buzzard Roost
+GA007,3,Mill Creek
+GA007,4,Dug Gap
+GA008,1,Resaca
+GA009,1,Adairsville
+GA010,1,New Hope Church
+GA011,1,Dallas
+GA011,2,New Hope Church
+GA011,3,Pumpkinvine Creek
+GA012,1,Pickett's Mills
+GA012,2,New Hope
+GA012,3,New Hope Church
+GA013,1,Marietta
+GA013,2,Pine Hill
+GA013,3,Pine Mountain
+GA013,4,Gilgal Creek
+GA013,5,Noonday Creek
+GA013,6,Ruff's Mill
+GA014,1,Kolb's Farm
+GA015,1,Kennesaw Mountain
+GA016,1,Peachtree Creek
+GA017,1,Atlanta
+GA018,1,Ezra Church
+GA018,2,Poor House
+GA019,1,Utoy Creek
+GA020,1,Second Dalton
+GA021,1,Lovejoy's Station
+GA022,1,Jonesborough
+GA023,1,Allatoona
+GA025,1,Griswoldville
+GA026,1,Buck Head Creek
+GA027,1,Waynesborough
+GA028,1,Second Fort McAllister
+ID001,1,Bear River
+ID001,2,Boa Ogoi
+IN001,1,Corydon
+KS001,1,Lawrence
+KS002,1,Baxter Springs
+KS003,1,Mine Creek
+KS003,2,Osage
+KS004,1,Marias des Cygnes
+KS004,2,Osage
+KS004,3,Trading Post
+KY001,1,Barbourville
+KY002,1,Camp Wildcat
+KY002,2,Wildcat Mountain
+KY003,1,Ivy Mountain
+KY003,2,Ivy Creek
+KY003,3,Ivy Narrows
+KY004,1,Rowlett's Station
+KY004,2,Woodsonville
+KY004,3,Green River
+KY005,1,Middle Creek
+KY006,1,Mill Springs
+KY006,2,Logan's Cross Roads
+KY006,3,Fishing Creek
+KY007,1,Richmond
+KY008,1,Munfordville
+KY008,2,Green River Bridge
+KY009,1,Perryville
+KY010,1,Paducah
+KY011,1,Cynthiana
+KY011,2,Kellar's Ridge
+LA001,1,Forts Jackson and St. Philip
+LA002,1,New Orleans
+LA003,1,Baton Rouge
+LA003,2,Magnolia Cemetery
+LA004,1,First Donaldsonville
+LA005,1,Georgia Landing
+LA005,2,Labadieville
+LA006,1,Fort Bisland
+LA006,2,Bethel Place
+LA007,1,Irish Bend
+LA007,2,Nerson's Woods
+LA007,3,Franklin
+LA008,1,Vermillion Bayou
+LA009,1,Plains Store
+LA009,2,Springfield Road
+LA010,1,Port Hudson
+LA011,1,Milliken's Bend
+LA012,1,LaFourche Crossing
+LA012,2,Lafourche Crossing
+LA013,1,Second Donaldsonville
+LA014,1,Goodrich's Landing
+LA014,2,The Mounds
+LA014,3,Lake Providence
+LA015,1,Kock's Plantation
+LA015,2,Cox's Plantation
+LA016,1,Stirling's Plantation
+LA016,2,Fordoche Bridge
+LA017,1,Fort DeRussy
+LA018,1,Mansfield
+LA018,2,Sabine Cross Roads
+LA018,3,Pleasant Grove
+LA019,1,Pleasant Hill
+LA020,1,Blair's Landing
+LA020,2,Pleasant Hill Landing
+LA021,1,Monett's Ferry
+LA021,2,Cane River Crossing
+LA022,1,Mansura
+LA022,2,Smith's Place
+LA022,3,Marksville
+LA023,1,Yellow Bayou
+LA023,2,Norwood's Plantation
+MD001,1,Hancock
+MD002,1,South Mountain
+MD002,2,Crampton's Gap
+MD002,3,Turner's Gap
+MD002,4,Fox's Gap
+MD003,1,Antietam
+MD003,2,Sharpsburg
+MD004,1,Williamsport
+MD004,2,Hagerstown
+MD004,3,Falling Waters
+MD006,1,Boonsboro
+MD007,1,Monocacy
+MD007,2,Battle that Saved Washington
+MD008,1,Folck's Mill
+MD008,2,Cumberland
+MN001,1,Fort Ridgely
+MN002,1,Wood Lake
+MO001,1,Boonville
+MO002,1,Carthage
+MO003,1,Liberty
+MO003,2,Blue Mills Landing
+MO003,3,Blue Mills
+MO004,1,Wilson's Creek
+MO004,2,Oak Hills
+MO005,1,Dry Wood Creek
+MO005,2,Big Dry Wood Creek
+MO005,3,Battle of the Mules
+MO006,1,First Lexington
+MO006,2,Battle of the Hemp Bales
+MO007,1,Fredericktown
+MO008,1,First Springfield
+MO008,2,Zagonyi's Charge
+MO009,1,Belmont
+MO010,1,Mount Zion Church
+MO011,1,Roan's Tan Yard
+MO011,2,Silver Creek
+MO012,1,Island Number Ten
+MO012,2,New Madrid
+MO013,1,Kirksville
+MO014,1,First Independence
+MO015,1,Lone Jack
+MO016,1,First Newtonia
+MO017,1,Clark's Mill
+MO017,2,Vera Cruz
+MO018,1,Second Springfield
+MO019,1,Hartville
+MO020,1,Cape Girardeau
+MO021,1,Fort Davidson
+MO021,2,Pilot Knob
+MO022,1,Glasgow
+MO023,1,Second Lexington
+MO024,1,Little Blue River
+MO024,2,Westport
+MO025,1,Second Independence
+MO026,1,Byram's Ford
+MO026,2,Big Blue River
+MO027,1,Westport
+MO028,1,Marmiton River
+MO028,2,Shiloh Creek
+MO028,3,Charlot's Farm
+MO029,1,Second Newtonia
+MS001,1,Iuka
+MS002,1,First Corinth
+MS003,1,Chickasaw Bayou
+MS003,2,Chickasaw Bluffs
+MS003,3,Walnut Hills
+MS004,1,Grand Gulf
+MS005,1,Snyder's Bluff
+MS005,2,Snyder's Mill
+MS006,1,Port Gibson
+MS006,2,Thompson's Hill
+MS007,1,Raymond
+MS008,1,Jackson
+MS009,1,Champion Hill
+MS009,2,Champion's Hill
+MS009,3,Baker's Creek
+MS010,1,Big Black River Bridge
+MS010,2,Big Black
+MS011,1,Vicksburg
+MS012,1,Meridian
+MS013,1,Okolona
+MS014,1,Brices Cross Roads
+MS014,2,Tishomingo Creek
+MS015,1,Tupelo
+MS015,2,Harrisburg
+MS016,1,Second Corinth
+NC001,1,Hatteras Inlet Batteries
+NC001,2,Forts Clark and Hatteras
+NC002,1,Roanoke Island
+NC002,2,Fort Huger
+NC003,1,New Berne
+NC004,1,Fort Macon
+NC005,1,South Mills
+NC005,2,Camden
+NC006,1,Tranter's Creek
+NC007,1,Kinston
+NC008,1,White Hall
+NC008,2,Whitehall
+NC008,3,White Hall Ferry
+NC009,1,Goldsborough Bridge
+NC010,1,Fort Anderson
+NC010,2,Deep Gully
+NC011,1,Washington
+NC012,1,Plymouth
+NC013,1,Albemarle Sound
+NC014,1,First Fort Fisher
+NC015,1,Second Fort Fisher
+NC016,1,Wilmington
+NC016,2,Fort Anderson
+NC016,3,Town Creek
+NC016,4,Forks Road
+NC016,5,Sugar Loaf Hill
+NC017,1,Wyse Fork
+NC017,2,Wilcox's Bridge
+NC017,3,Wise's Fork
+NC017,4,Second Kinston
+NC017,5,Second Southwest Creek
+NC017,6,Kelly's Mill Pond
+NC018,1,Monroe's Cross Roads
+NC018,2,Fayetteville Road
+NC018,3,Blue's Farm
+NC019,1,Averasborough
+NC019,2,Taylor's Hole Creek
+NC019,3,Smithville
+NC019,4,Smith's Ferry
+NC019,5,Black River
+NC020,1,Bentonville
+NC020,2,Bentonsville
+ND001,1,Big Mound
+ND002,1,Dead Buffalo Lake
+ND003,1,Stony Lake
+ND004,1,Whitestone Hill
+ND005,1,Killdeer Mountain
+ND005,2,Tahkahokuty Mountain
+NM001,1,Valverde
+NM002,1,Glorieta Pass
+NM002,2,La Glorieta Pass
+OH001,1,Buffington Island
+OH001,2,St. George's Creek
+OH002,1,Salineville
+OH002,2,New Lisbon
+OH002,3,New Lisbon Road
+OH002,4,Wellsville
+OK001,1,Round Mountain
+OK001,2,Round Mountains
+OK002,1,Chusto-Talasah
+OK002,2,Caving Banks
+OK003,1,Chustenahlah
+OK004,1,Old Fort Wayne
+OK004,2,Beattie's Prairie
+OK004,3,Beaty's Prairie
+OK005,1,Middle Boggy Depot
+OK005,2,Middle Boggy
+OK006,1,Cabin Creek
+OK007,1,Honey Springs
+OK007,2,Elk Creek
+OK007,3,Shaw's Inn
+PA001,1,Hanover
+PA002,1,Gettysburg
+SC001,1,Fort Sumter
+SC002,1,Secessionville
+SC002,2,Fort Lamar
+SC002,3,James Island
+SC003,1,Simmon's Bluff
+SC004,1,First Charleston Harbor
+SC004,2,Fort Sumter
+SC005,1,First Fort Wagner
+SC005,2,First Assault
+SC005,3,Morris Island
+SC006,1,Grimball's Landing
+SC006,2,Secessionville
+SC006,3,James Island
+SC007,1,Second Fort Wagner
+SC007,2,Second Assault
+SC007,3,Morris Island
+SC008,1,Second Fort Sumter
+SC008,2,Morris Island
+SC009,1,Second Charleston Harbor
+SC009,2,Battery Gregg
+SC009,3,Fort Wagner
+SC009,4,Morris Island
+SC009,5,Fort Sumter
+SC010,1,Honey Hill
+SC011,1,Rivers' Bridge
+SC011,2,Salkehatchie River
+SC011,3,Hickory Hill
+SC011,4,Owens' Cross Roads
+SC011,5,Lawtonville
+SC011,6,Duck Creek
+TN001,1,Fort Henry
+TN002,1,Fort Donelson
+TN003,1,Shiloh
+TN003,2,Pittsburg Landing
+TN004,1,First Memphis
+TN005,1,First Chattanooga
+TN006,1,First Murfreesboro
+TN007,1,Hatchie's Bridge
+TN007,2,Davis Bridge
+TN007,3,Matamora
+TN008,1,Hartsville
+TN009,1,Jackson
+TN010,1,Stones River
+TN010,2,Second Murfreesboro
+TN011,1,Parker's Cross Roads
+TN012,1,Dover
+TN012,2,Second Fort Donelson
+TN013,1,Thompson's Station
+TN014,1,Vaught's Hill
+TN014,2,Milton
+TN015,1,Brentwood
+TN016,1,First Franklin
+TN017,1,Hoover's Gap
+TN018,1,Second Chattanooga
+TN019,1,Blountsville
+TN020,1,Blue Springs
+TN021,1,Wauhatchie
+TN021,2,Brown's Ferry
+TN022,1,Colliersville
+TN023,1,Campbell's Station
+TN024,1,Third Chattanooga
+TN025,1,Fort Sanders
+TN025,2,Fort Loudon
+TN026,1,Bean's Station
+TN027,1,Mossy Creek
+TN028,1,Dandridge
+TN029,1,Fair Garden
+TN030,1,Fort Pillow
+TN031,1,Second Memphis
+TN032,1,Johnsonville
+TN033,1,Bull's Gap
+TN034,1,Columbia
+TN035,1,Spring Hill
+TN036,1,Second Franklin
+TN037,1,Third Murfreesboro
+TN037,2,Wilkinson Pike
+TN037,3,Cedars
+TN038,1,Nashville
+TX001,1,First Sabine Pass
+TX002,1,First Galveston
+TX003,1,Second Galveston
+TX005,1,Palmito Ranch
+TX005,2,Palmito Hill
+TX006,1,Second Sabine Pass
+VA001,1,Sewell's Point
+VA002,1,Aquia Creek
+VA003,1,Big Bethel
+VA003,2,Bethel Church
+VA003,3,Great Bethel
+VA004,1,Blackburn's Ford
+VA004,2,Bull Run
+VA005,1,First Manassas
+VA005,2,First Bull Run
+VA006,1,Ball's Bluff
+VA006,2,Harrison's Landing
+VA006,3,Leesburg
+VA007,1,Dranesville
+VA008,1,Hampton Roads
+VA008,2,Monitor and Merrimack
+VA008,3,Battle of the Ironclads
+VA009,1,Yorktown
+VA010,1,Williamsburg
+VA010,2,Fort Magruder
+VA011,1,Eltham's Landing
+VA011,2,Barhamsville
+VA011,3,West Point
+VA012,1,Drewry's Bluff
+VA012,2,Fort Darling
+VA012,3,Fort Drewry
+VA013,1,Hanover Court House
+VA013,2,Slash Church
+VA014,1,Seven Pines
+VA014,2,Fair Oaks
+VA014,3,Fair Oaks Station
+VA015,1,Oak Grove
+VA015,2,French's Field
+VA015,3,King's School House
+VA016,1,Beaver Dam Creek
+VA016,2,Mechanicsville
+VA016,3,Ellerson's Mill
+VA017,1,Gaines' Mill
+VA017,2,First Cold Harbor
+VA018,1,Garnett's and Golding's Farms
+VA019,1,Savage's Station
+VA020,1,Glendale
+VA020,2,Nelson's Farm
+VA020,3,Frayser's Farm
+VA020,4,Charles City Cross Roads
+VA020,5,White Oak Swamp
+VA020,6,New Market Road
+VA020,7,Riddell's Shop
+VA021,1,Malvern Hill
+VA021,2,Poindexter's Farm
+VA022,1,Cedar Mountain
+VA022,2,Slaughter's Mountain
+VA022,3,Cedar Run
+VA023,1,First Rappahannock Station
+VA023,2,Waterloo Bridge
+VA023,3,White Sulphur Springs
+VA023,4,Lee Springs
+VA023,5,Freeman's Ford
+VA024,1,Manssas Station Operations
+VA024,2,Bristoe Station
+VA024,3,Kettle Run
+VA024,4,Bull Run Bridge
+VA024,5,Union Mills
+VA025,1,Thoroughfare Gap
+VA025,2,Chapman's Mill
+VA026,1,Second Manassas
+VA026,2,Second Bull Run
+VA026,3,Manassas Plains
+VA026,4,Groveton
+VA026,5,Gainesville
+VA026,6,Brawner's Farm
+VA027,1,Chantilly
+VA027,2,Ox Hill
+VA028,1,First Fredericksburg
+VA028,2,First Marye's Heights
+VA029,1,Kelly's Ford
+VA029,2,Kellysville
+VA030,1,Suffolk
+VA030,2,Norfleet Battery House
+VA031,1,Suffolk
+VA031,2,Fort Huger
+VA031,3,Hill's Point
+VA032,1,Chancellorsville
+VA033,1,Salem Church
+VA033,2,Banks' Ford
+VA034,1,Second Fredericksburg
+VA034,2,Second Marye's Heights
+VA035,1,Brandy Station
+VA035,2,Fleetwood Hill
+VA036,1,Aldie
+VA037,1,Middleburg
+VA038,1,Upperville
+VA039,1,First Auburn
+VA039,2,Catlett's Station
+VA039,3,St. Stephen's Church
+VA040,1,Bristoe County
+VA041,1,Second Auburn
+VA041,2,Coffee Hill
+VA042,1,Buckland Mills
+VA042,2,Buckland Races
+VA042,3,Chestnut Hill
+VA043,1,Second Rappahannock Station
+VA044,1,Mine Run
+VA044,2,Payne's Farm
+VA044,3,New Hope Church
+VA045,1,Morton's Ford
+VA045,2,Rapidan River
+VA046,1,Wilderness
+VA046,2,Parker's Store
+VA046,3,Craig's Meeting House
+VA046,4,Todd's Tavern
+VA046,5,Brock Road
+VA046,6,The Furnaces
+VA047,1,Port Walthall Junction
+VA048,1,Spotsylvania Court House
+VA048,2,Laurel Hill and Corbin's Bridge
+VA048,3,Ni River
+VA048,4,Bloody Angle
+VA048,5,Piney Branch Church
+VA048,6,Harrison House
+VA048,7,Harris Farm
+VA049,1,Cloyd's Mountain
+VA050,1,Swift Creek
+VA050,2,Arrowfield Church
+VA051,1,Chester Station
+VA052,1,Yellow Tavern
+VA053,1,Proctor's Creek
+VA053,2,Drewry's Bluff
+VA053,3,Fort Darling
+VA054,1,Ware Bottom Church
+VA055,1,North Anna
+VA055,2,Telegraph Road Bridge
+VA055,3,Jericho Mill
+VA055,4,Ox Ford
+VA055,5,Quarles Mill
+VA055,6,Hanover Junction
+VA056,1,Wilson's Wharf
+VA056,2,Fort Pocahontas
+VA057,1,Totopotomoy Creek
+VA057,2,Bethesda Church
+VA057,3,Crumps Creek
+VA057,4,Matadequin Creek
+VA057,5,Shady Grove Road
+VA057,6,Hanovertown
+VA058,1,Haw's Shop
+VA058,2,Enon Church
+VA059,1,Old Church
+VA059,2,Matadequin Creek
+VA062,1,Cold Harbor
+VA062,2,Second Cold Harbor
+VA063,1,Petersburg
+VA063,2,Assault on Petersburg
+VA064,1,Lynchburg
+VA065,1,Jerusalem Plank Road
+VA065,2,First Weldon Railroad
+VA066,1,Saint Mary's Church
+VA066,2,Nance's Shop
+VA067,1,Sappony Church
+VA067,2,Stony Creek Depot
+VA068,1,First Ream's Station
+VA068,2,First Reams' Station
+VA069,1,First Deep Bottom
+VA069,2,Darbytown
+VA069,3,Strawberry Plains
+VA069,4,New Market Road
+VA069,5,Gravel Hill
+VA070,1,Crater
+VA070,2,The Mine
+VA071,1,Second Deep Bottom
+VA071,2,New Market Road
+VA071,3,Fussell's Mill
+VA071,4,Bailey's Creek
+VA071,5,Charles City Road
+VA071,6,White's Tavern
+VA072,1,Globe Tavern
+VA072,2,Second Weldon Railroad
+VA072,3,Yellow Tavern
+VA072,4,Yellow House
+VA072,5,Blick's Station
+VA073,1,Second Ream's Station
+VA073,2,Second Reams' Station
+VA074,1,Peebles' Farm
+VA074,2,Poplar Springs Church
+VA074,3,Wyatt's Farm
+VA074,4,Chappell's House
+VA074,5,Pegram's Farm
+VA074,6,Vaughan Road
+VA075,1,Chaffin's Farm
+VA075,2,New Market Heights
+VA075,3,Laurel Hill
+VA076,1,First Saltville
+VA077,1,Darbytown and New Market Roads
+VA077,2,Johnson's Farm
+VA077,3,Fourmile Creek
+VA078,1,Darbytown Road
+VA078,2,Alms House
+VA079,1,Boydton Plank Road
+VA079,2,Hatcher's Run
+VA079,3,Burgess' Mill
+VA080,1,Fair Oaks and Darbytown Road
+VA080,2,Second Fair Oaks
+VA081,1,Marion
+VA082,1,Second Saltville
+VA083,1,Hatcher's Run
+VA083,2,Dabney's Mill
+VA083,3,Rowanty Creek
+VA083,4,Armstrong's Mill
+VA083,5,Vaughan Road
+VA084,1,Fort Stedman
+VA085,1,Lewis's Farm
+VA085,2,Quaker Road
+VA085,3,Military Road
+VA085,4,Gravelly Run
+VA086,1,Dinwiddie Court House
+VA087,1,White Oak Road
+VA087,2,Hatcher's Run
+VA087,3,Gravelly Run
+VA087,4,Boydton Plank Road
+VA087,5,White Oak Ridge
+VA088,1,Five Forks
+VA089,1,Petersburg
+VA089,2,The Breakthrough
+VA090,1,Sutherland's Station
+VA091,1,Amelia Springs
+VA092,1,Rice's Station
+VA092,2,Rice's Depot
+VA093,1,Sailor's Creek
+VA093,2,Hillsman Farm
+VA093,3,Lockett Farm
+VA094,1,Cumberland Church
+VA094,2,Farmville
+VA095,1,High Bridge
+VA096,1,Appomattox Station
+VA097,1,Appomattox Court House
+VA098,1,Petersburg
+VA098,2,Old Men and Young Boys
+VA099,1,Trevilian Station
+VA099,2,Trevilians
+VA100,1,Cockpit Point
+VA100,2,Batteries at Evansport
+VA100,3,Freestone Point
+VA100,4,Shipping Point
+VA101,1,First Kernstown
+VA102,1,McDowell
+VA102,2,Sitlington's Hill
+VA103,1,Front Royal
+VA103,2,Guard Hill
+VA103,3,Cedarville
+VA104,1,First Winchester
+VA104,2,Bowers Hill
+VA105,1,Cross Keys
+VA106,1,Port Republic
+VA107,1,Second Winchester
+VA108,1,Manassas Gap
+VA108,2,Wapping Heights
+VA109,1,Cove Mountain
+VA110,1,New Market
+VA111,1,Piedmont
+VA113,1,Staunton River Bridge
+VA113,2,Blacks and Whites
+VA113,3,Old Men and Young Boys
+VA114,1,Cool Spring
+VA114,2,Island Ford
+VA114,3,Parkers Ford
+VA114,4,Snickers Ferry
+VA114,5,Castleman's Ferry
+VA115,1,Rutherford's Farm
+VA116,1,Second Kernstown
+VA117,1,Guard Hill
+VA117,2,Front Royal
+VA117,3,Cedarville
+VA118,1,Berryville
+VA119,1,Opequon
+VA119,2,Third Winchester
+VA120,1,Fisher's Hill
+VA121,1,Tom's Brook
+VA121,2,Woodstock Races
+VA122,1,Cedar Creek
+VA122,2,Belle Grove
+VA123,1,Waynesboro
+VA124,1,Namozine Church
+VA125,1,Walkerton
+VA125,2,Mantapike Hill
+WV001,1,Philippi
+WV001,2,Philippi Races
+WV002,1,Hoke's Run
+WV002,2,Falling Waters
+WV002,3,Hainesville
+WV003,1,Rich Mountain
+WV004,1,Kessler's Cross Lanes
+WV004,2,Cross Lanes
+WV005,1,Cheat Mountain
+WV005,2,Cheat Mountain Summit
+WV006,1,Carnifex Ferry
+WV007,1,Greenbrier River
+WV007,2,Camp Bartow
+WV008,1,Camp Allegheny
+WV008,2,Allegheny Mountain
+WV009,1,Princeton Court House
+WV009,2,Actions at Wolf Creek
+WV010,1,Harpers Ferry
+WV012,1,Droop Mountain
+WV013,1,Moorefield
+WV013,2,Oldfields
+WV014,1,Summit Point
+WV014,2,Flowing Springs
+WV014,3,Cameron's Depot
+WV015,1,Smithfield Crossing
+WV016,1,Shepherdstown
+WV016,2,Botelers' Ford

@@ -1,0 +1,404 @@
+commander_id,commander_name,belligerent_id
+1,A.A. Humphreys,1
+2,A.C. Harding,1
+3,A.C. Rhind,1
+4,A.H. Foote,1
+5,A.J. Drake,1
+6,A.J. Smith,1
+7,Abel Streight,1
+8,Absalom B. Moore,1
+9,Adolph Englemann,1
+10,Albert S. Hall,1
+11,Albert Stickney,1
+12,Albin F. Schoepf,1
+13,Alexander McD. McCook,1
+14,Alfred H. Terry,1
+15,Alfred Pleasonton,1
+16,Alfred Sully,1
+17,Alfred Terry,1
+18,Alfred Torbert,1
+19,Alfred W. Ellet,1
+20,Alvan C. Gillem,1
+21,Ambrose E. Burnside,1
+22,Andrew H. Foote,1
+23,August Kautz,1
+24,August Willich,1
+25,Augustus H. Kilty,1
+26,Benjamin F. Butler,1
+27,Benjamin F. Kelly,1
+28,Benjamin M. Prentiss,1
+29,C.C. Washburn,1
+30,C.R. Thompson,1
+31,Charles C. Walcutt,1
+32,Charles Ellet,1
+33,Charles H. Davis,1
+34,Charles Hovey,1
+35,Charles P. Stone,1
+36,Charles Willette,1
+37,Chester Harding,1
+38,Christopher C. Augur,1
+39,Comdr. A.A. Semmes,1
+40,Cuvier Grover,1
+41,Cyrus L. Dunham,1
+42,D.L. Braine,1
+43,David Birney,1
+44,David D. Porter,1
+45,David G. Farragut,1
+46,David Hunter,1
+47,David M. Gregg,1
+48,Dixon S. Miles,1
+49,Don Carlos Buell,1
+50,E.O.C. Ord,1
+51,E.R.S. Canby,1
+52,Ebenezer Pierce,1
+53,Edward Baker,1
+54,Edward Bloodgood,1
+55,Edward H. Hobson,1
+56,Edward Hatch,1
+57,Edward M. King,1
+58,Edward M. McCook,1
+59,Edward O.C. Ord,1
+60,Edward Wild,1
+61,Edwin Sumner,1
+62,Egbert B. Brown,1
+63,Emil Adams,1
+64,Emory S. Foster,1
+65,Erastus Tyler,1
+66,F.A. Osborne,1
+67,F.W. Lander,1
+68,Fitz John Porter,1
+69,Francis Drake,1
+70,Francis J. Herron,1
+71,Francis P. Blair,1
+72,Franz Sigel,1
+73,Fred Steele,1
+74,Frederick Crocker,1
+75,Friedrich Salomon,1
+76,G.K. Warren,1
+77,G.W. Taylor,1
+78,George A. Custer,1
+79,George B. McClellan,1
+80,George Crook,1
+81,George G. Meade,1
+82,George H. Thomas,1
+83,George Stoneman,1
+84,Godfrey Weitzel,1
+85,Gordon Granger,1
+86,Graham N. Fitch,1
+87,H. Judson Kilpatrick,1
+88,Harvey Brown,1
+89,Henry Benham,1
+90,Henry Hastings Sibley,1
+91,Henry Slocum,1
+92,Henry W. Halleck,1
+93,Henry W. Wessells,1
+94,Hermann Lieb,1
+95,Hiram Anderson,1
+96,Hiram E. Barstow,1
+97,Horatio G. Wright,1
+98,Horatio Wright,1
+99,Irvin McDowell,1
+100,Isaac J. Black,1
+101,Isaac S. Burrell,1
+102,Isaac Stevens,1
+103,J.B. Plummer,1
+104,J.C. Caldwell,1
+105,J.H. Lane,1
+106,J.M. Shackelford,1
+107,Jacob D. Cox,1
+108,James A. Mulligan,1
+109,James B. McPherson,1
+110,James B. Pond,1
+111,James B. Steedman,1
+112,James G. Blunt,1
+113,James Garfield,1
+114,James H. Ward,1
+115,James H. Wilson,1
+116,James M. Williams,1
+117,James Negley,1
+118,James Ricketts,1
+119,James Shackelford,1
+120,James T. Buel,1
+121,James W. Shirk,1
+122,James Wilson,1
+123,James Zagonyi,1
+124,Jeremiah C. Sullivan,1
+125,Jesse Lee Reno,1
+126,John A. McClernand,1
+127,John C. Chivington,1
+128,John C. Fremont,1
+129,John Chivington,1
+130,John G. Foster,1
+131,John G. Parke,1
+132,John Gibbon,1
+133,John H. McNeil,1
+134,John Hatch,1
+135,John M. Brannan,1
+136,John M. Corse,1
+137,John M. Schofield,1
+138,John McNeil,1
+139,John Newton,1
+140,John P. Slough,1
+141,John Peck,1
+142,John Pope,1
+143,John R. Kenly,1
+144,John Rodgers,1
+145,John Scott,1
+146,John Sedgwick,1
+147,John T. Wilder,1
+148,John W. Davidson,1
+149,John W. Foster,1
+150,John Worden,1
+151,Joseph A. Mower,1
+152,Joseph D. Bullen,1
+153,Joseph Hooker,1
+154,Joseph Mower,1
+155,Joseph Reynolds,1
+156,Joshua W. Sill,1
+157,Lew Wallace,1
+158,Lewis Jordan,1
+159,Lionel F. Booth,1
+160,Lovell H. Rousseau,1
+161,Melancton Smith,1
+162,Napoleon J.T. Dana,1
+163,Nathan Kimball,1
+164,Nathaniel Banks,1
+165,Nathaniel Lyon,1
+166,Nathaniel P. Banks,1
+167,Nelson A. Miles,1
+168,Oliver O. Howard,1
+169,Opothleyahola,1
+170,P. Drayton,1
+171,Patrick Edward Connor,1
+172,Philip Kearny,1
+173,Philip Sheridan,1
+174,Powell Clayton,1
+175,Quincy A. Gillmore,1
+176,Quincy Gillmore,1
+177,R.H. Wyman,1
+178,Robert Anderson,1
+179,Robert Milroy,1
+180,Robert Patterson,1
+181,Robert S. Granger,1
+182,Robert Schenck,1
+183,S.F. Du Pont,1
+184,Samuel D. Sturgis,1
+185,Samuel Merrill,1
+186,Samuel R. Curtis,1
+187,Stephen A. Hurlbut,1
+188,Stephen Burbridge,1
+189,Stephen G. Hicks,1
+190,Stephen Gano Burbridge,1
+191,T. Read,1
+192,Theodore H. Barrett,1
+193,Thomas A. Morris,1
+194,Thomas Ewing Jr.,1
+195,Thomas Kilby Smith,1
+196,Thomas T. Crittenden,1
+197,Thomas Williams,1
+198,Timothy J. Sheehan,1
+199,Truman Seymour,1
+200,Ulric Dahlgren,1
+201,Ulysses S. Grant,1
+202,W.B. Renshaw,1
+203,W.M.G. Torrence,1
+204,Wesley Merritt,1
+205,William A. Averell,1
+206,William B. Franklin,1
+207,William B. Hazen,1
+208,William F. Bradford,1
+209,William F. Cloud,1
+210,William Franklin,1
+211,William H. French,1
+212,William Nelson,1
+213,William P. Benton,1
+214,William P. Carlin,1
+215,William S. Rosecrans,1
+216,William Sooy Smith,1
+217,William T. Sherman,1
+218,William Vandever,1
+219,William W. Averell,1
+220,Winfield Scott Hancock,1
+221,john Cloburn,1
+222,A.P. Hill,2
+223,Albert Jenkins,2
+224,Albert Ruse,2
+225,Albert Sidney Johnston,2
+226,Alexander P. Stewart,2
+227,Alfred E. Jackson,2
+228,Alfred Mouton,2
+229,Ambrose Wright,2
+230,Bear Hunter,4
+231,Ben McCulloch,2
+232,Beverly Robertson,2
+233,Black Kettle,3
+234,Braxton Bragg,2
+235,Bushrod R. Johnson,2
+236,Cadmus Wilcox,2
+237,Caleb Dorsey,2
+238,Catesby R. Jones,2
+239,Charles Colcock,2
+240,Charles F. Hopkins,2
+241,Charles Field,2
+242,Charles H. Olmstead,2
+243,Charles L. Pyron,2
+244,Charles Lamb,2
+245,Claiborne Jackson,2
+246,Colton Greene,2
+247,D.H. Hill,2
+248,Daniel Ruggles,2
+249,David Rice Atchison,2
+250,Douglas H. Cooper,2
+251,E. Farrand,2
+252,E. Kirby Smith,2
+253,Earl Van Dorn,2
+254,Edward Johnson,2
+255,Felix Zollicoffer,2
+256,Fitzhugh Lee,2
+257,Frank P. Powers,2
+258,Franklin Buchanan,2
+259,Franklin Gardner,2
+260,G.W. Smith,2
+261,G.W. Thompson,2
+262,George A. Anderson,2
+263,George A. Porterfield,2
+264,George B. Crittenden,2
+265,George Pickett,2
+266,George Singletary,2
+267,Gideon J. Pillow,2
+268,Gideon Pillow,2
+269,Gustavius W. Smith,2
+270,Hamilton P. Bee,2
+271,Henry E. McCulloch,2
+272,Henry H. Sibley,2
+273,Henry Heth,2
+274,Henry R. Jackson,2
+275,Henry Wise,2
+276,Humphrey Marshall,2
+277,Inkpaduta,5
+278,J.A. Poindexter,2
+279,J.E.B. Stuart,2
+280,J.S. Irvine,2
+281,J.T. Hughes,2
+282,J.W. Cooke,2
+283,J.W. Pearson,2
+284,James B. Fagan,2
+285,James E. Carter,2
+286,James E. Montgomery,2
+287,James F. Fagan,2
+288,James Frazier,2
+289,James Longstreet,2
+290,James McCullough,2
+291,James McQueen McIntosh,2
+292,James P. Major,2
+293,James R. Chalmers,2
+294,James S. Rains,2
+295,Jeff Thompson,2
+296,Jeremiah Vard Cockrell,2
+297,Joe Shelby,2
+298,Joel A. Battle,2
+299,John B. Clark,2
+300,John B. Floyd,2
+301,John B. Gordon,2
+302,John B. Hood,2
+303,John B. Magruder,2
+304,John C. Breckinridge,2
+305,John C. Pemberton,2
+306,John Echols,2
+307,John Floyd,2
+308,John Gregg,2
+309,John Hunt Morgan,2
+310,John Jumper,2
+311,John K. Mitchell,2
+312,John McCausland,2
+313,John P. McCown,2
+314,John Pegram,2
+315,John Q. Burbridge,2
+316,John S. Bowen,2
+317,John S. Ford,2
+318,John S. Marmaduke,2
+319,John S. Williams,2
+320,John Taylor Wood,2
+321,John Westcott,2
+322,Johnson Hagood,2
+323,Johnson K. Duncan,2
+324,Joseph C. Porter,2
+325,Joseph E. Johnston,2
+326,Joseph Finegan,2
+327,Joseph Fry,2
+328,Joseph J. Cook,2
+329,Joseph Shelby,2
+330,Joseph Wheeler,2
+331,Jubal A. Early,2
+332,Lafayette McLaws,2
+333,Lawrence O'B. Branch,2
+334,Lawrence O'Bryan Branch,2
+335,Leonidas Polk,2
+336,Lindsay Walker,2
+337,Little Crow,2
+338,Lloyd Tilghman,2
+339,Louis Hebert,2
+340,M. Jeff Thompson,2
+341,Mansfield Lovell,2
+342,Matthew C. Butler,2
+343,Micah Jenkins,2
+344,Moses J. White,2
+345,Moses W. Hannon,2
+346,Nathan B. Forrest,2
+347,Nathan Evans,2
+348,Nathan G. Evans,2
+349,P.G.T. Beauregard,2
+350,Patrick R. Cleburne,2
+351,Peyton Colquitt,2
+352,Phillippe Landry,2
+353,Pleasant J. Philips,2
+354,Randall L. Gibson,2
+355,Richard Ewell,2
+356,Richard H. Anderson,2
+357,Richard L. Page,2
+358,Richard S. Ewell,2
+359,Richard Taylor,2
+360,Richard W. Dowling,2
+361,Robert E. Lee,2
+362,Robert Hoke,2
+363,Robert S. Garnett,2
+364,S.D. Ramseur,2
+365,S.G. French,2
+366,S.S. Lee,2
+367,Sam Jones,2
+368,Samuel Bell Maxey,2
+369,Samuel G. French,2
+370,Simon B. Buckner,2
+371,St. John R. Liddell,2
+372,Stand Watie,2
+373,Stephen D. Lee,2
+374,Sterling Price,2
+375,Theophilus H. Holmes,2
+376,Thomas C. Hindman,2
+377,Thomas Clingman,2
+378,Thomas Green,2
+379,Thomas J. Churchill,2
+380,Thomas J. Jackson,2
+381,Thomas L. Rosser,2
+382,Thomas Munford,2
+383,Tom Green,2
+384,Upton Hays,2
+385,W.H. Parsons,2
+386,W.L. Cabell,2
+387,Wade Hampton,2
+388,Walter Gwynn,2
+389,William Byrd,2
+390,William C. Quantrill,2
+391,William E. Jones,2
+392,William F. Martin,2
+393,William H. Jackson,2
+394,William H.F. Lee,2
+395,William J. Hardee,2
+396,William Mahone,2
+397,William Parsons,2
+398,William Pendleton,2
+399,William R. Miles,2
+400,William R. Scurry,2
+401,William T. Martin,2
+402,William W. Mackall,2
+403,X.B. Debray,2

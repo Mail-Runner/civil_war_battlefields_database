@@ -1,0 +1,121 @@
+campaign_id,campaign_name,theater_id,start_date,end_date
+1,Blockade of the Chesapeake Bay,1,1861-05-01,1861-06-30
+2,Operations in Western Virginia,1,1861-06-01,1861-12-31
+3,Manassas Campaign,1,1861-07-01,1861-07-31
+4,Blockade of the Carolina Coast,1,1861-08-01,1861-12-31
+5,McClellan's Operations in Northern Virginia,1,1861-10-01,1861-12-31
+6,Blockade of the Potomac River,1,1861-10-01,1862-01-31
+7,Jackson's Operations against the B&O Railroad,1,1862-01-01,1862-01-31
+8,Burnside's North Carolina Expedition,1,1862-01-01,1862-07-31
+9,Jackson's Shenandoah Valley Campaign,1,1862-03-01,1862-06-30
+10,Peninsula Campaign,1,1862-03-01,1862-09-30
+11,Northern Virginia Campaign,1,1862-06-01,1862-09-30
+12,Maryland Campaign,1,1862-09-01,1862-09-30
+13,Fredericksburg Campaign,1,1862-11-01,1862-12-31
+14,Goldsborough Expedition,1,1862-12-01,1862-12-31
+15,Longstreet's Tidewater Operations,1,1863-02-01,1863-05-31
+16,Cavalry Operations along the Rappahannock,1,1863-03-01,1863-03-31
+17,Chancellorsville Campaign,1,1863-04-01,1863-05-31
+18,Gettysburg Campaign,1,1863-06-01,1863-08-31
+19,Bristoe Campaign,1,1863-10-01,1863-11-30
+20,Averell's Raid on the Virginia & Tennessee Railroad,1,1863-11-01,1863-11-30
+21,Mine Run Campaign,1,1863-11-01,1863-12-31
+22,Demonstration on the Rapidan River,1,1864-02-01,1864-02-29
+23,Kilpatrick-Dahlgren Raid,1,1864-02-01,1864-03-31
+24,Operations against Plymouth,1,1864-04-01,1864-05-31
+25,Crook-Averell Raid on the Virginia & Tennessee Railroad,1,1864-05-01,1864-05-31
+26,Bermuda Hundred Campaign,1,1864-05-01,1864-06-30
+27,Grant's Overland Campaign,1,1864-05-01,1864-06-30
+28,Lynchburg Campaign,1,1864-05-01,1864-06-30
+29,Early's Raid and Operations against the B&O Railroad,1,1864-06-01,1864-08-31
+30,Richmond-Petersburg Campaign,1,1864-06-01,1865-03-31
+31,Sheridan's Shenandoah Valley Campaign,1,1864-08-01,1864-12-31
+32,Expedition against Fort Fisher,1,1864-12-01,1864-12-31
+33,Operations against Fort Fisher and Wilmington,1,1865-01-01,1865-02-28
+34,Richmond-Petersburg Campaign,1,1865-01-01,1865-03-31
+35,Sheridan's Expedition to Petersburg,1,1865-02-01,1865-03-31
+36,Appomattox Campaign,1,1865-03-01,1865-04-30
+37,Operations in Charleston Harbor,2,1861-04-01,1861-04-30
+38,Operations of Gulf Blockading Squadron,2,1861-10-01,1861-10-31
+39,Operations against Fort Pulaski,2,1862-04-01,1862-04-30
+40,Expedition to and Capture of New Orleans,2,1862-04-01,1862-05-31
+41,Operations against Charleston,2,1862-06-01,1862-06-30
+42,Operations against Tampa,2,1862-06-01,1862-07-31
+43,Operations against Baton Rouge,2,1862-07-01,1862-08-31
+44,Expedition to St. Johns Bluff,2,1862-09-01,1862-10-31
+45,Operations in LaFourche District,2,1862-10-01,1862-10-31
+46,Naval Attacks on Fort McAllister,2,1863-01-01,1863-03-31
+47,Operations in West Louisiana,2,1863-04-01,1863-04-30
+48,Operations against Defenses of Charleston,2,1863-04-01,1863-12-31
+49,Siege of Port Hudson,2,1863-05-01,1863-07-31
+50,Taylor's Operations in West Louisiana,2,1863-06-01,1863-09-30
+51,Expedition to Hillsborough River,2,1863-10-01,1863-10-31
+52,Florida Expedition,2,1864-02-01,1864-02-29
+53,Operations near St. Marks Florida,2,1865-03-01,1865-03-31
+54,Kentucky Confederate Offensive,3,1861-09-01,1861-12-31
+55,Operations at the Ohio and Mississippi River Confluence,3,1861-11-01,1861-11-30
+56,Offensive in Eastern Kentucky,3,1862-01-01,1862-01-31
+57,Federal Penetration up the Cumberland and Tennessee Rivers,3,1862-02-01,1862-06-30
+58,Joint Operations on the Middle Mississippi River,3,1862-02-01,1862-06-30
+59,Confederate Heartland Offensive,3,1862-06-01,1862-10-31
+60,Iuka and Corinth Operations,3,1862-09-01,1862-10-31
+61,Stones River Campaign,3,1862-12-01,1863-01-31
+62,Forrest's Expedition into West Tennessee,3,1862-12-01,1863-01-31
+63,Operations against Vicksburg,3,1862-12-01,1863-01-31
+64,Grant's Operations against Vicksburg,3,1863-03-01,1863-07-31
+65,Middle Tennessee Operations,3,1863-02-01,1863-04-30
+66,Streight's Raid in Alabama and Georgia,3,1863-04-01,1863-04-30
+67,Tullahoma (or Middle Tennessee) Campaign,3,1863-06-01,1863-06-30
+68,Morgan's Raid in Kentucky> Indiana> Ohio,3,1863-07-01,1863-07-31
+69,Chickamauga Campaign,3,1863-08-01,1863-09-30
+70,East Tennessee Campaign,3,1863-09-01,1863-10-31
+71,Reopening of the Tennessee River,3,1863-10-01,1863-10-31
+72,Operations on the Memphis & Charleston Railroad,3,1863-11-01,1863-11-30
+73,Chattanooga-Ringgold Campaign,3,1863-11-01,1863-11-30
+74,Knoxville Campaign,3,1863-11-01,1863-12-31
+75,Operations about Dandridge> Tennessee,3,1863-12-01,1864-01-31
+76,Operations in North Alabama,3,1864-01-01,1864-01-31
+77,Meridian and Yazoo River Expeditions,3,1864-02-01,1864-02-29
+78,Demonstration on Dalton,3,1864-02-01,1864-02-29
+79,Forrest's Expedition into West Tennessee and Kentucky,3,1864-03-01,1864-04-30
+80,Atlanta Campaign,3,1864-05-01,1864-09-30
+81,Morgan's Raid into Kentucky,3,1864-06-01,1864-06-30
+82,Forrest's Defense of Mississippi,3,1864-06-01,1864-08-31
+83,Operations in Mobile Bay,3,1864-08-01,1864-08-31
+84,Franklin-Nashville Campaign,3,1864-09-01,1864-12-31
+85,Burbridge's Raid into Southwest Virginia,3,1864-09-01,1864-10-31
+86,Breckinridge's Advance into East Tennessee,3,1864-11-01,1864-11-30
+87,Savannah Campaign,3,1864-11-01,1864-12-31
+88,Stoneman's Raid into Southwest Virginia,3,1864-12-01,1864-12-31
+89,Campaign of the Carolinas,3,1865-02-01,1865-04-30
+90,Mobile Campaign,3,1865-03-01,1865-04-30
+91,Wilson's Raid on Alabama and Georgia,3,1865-04-01,1865-04-30
+92,Operations to Control Missouri,4,1861-06-01,1861-10-31
+93,Operations in the Indian Territory,4,1861-11-01,1861-12-31
+94,Operations in Northeast Missouri,4,1861-12-01,1862-01-31
+95,Sibley's New Mexico Campaign,4,1862-02-01,1862-03-31
+96,Pea Ridge Campaign,4,1862-03-01,1862-03-31
+97,Operations on White River,4,1862-06-01,1862-06-30
+98,Operations near Cache River> Arkansas,4,1862-07-01,1862-07-31
+99,Operations North of Boston Mountains,4,1862-08-01,1862-11-30
+100,Operations to Suppress the Dakota Uprising,4,1862-08-01,1862-09-30
+101,Operations to Blockade the Texas Coast,4,1862-09-01,1863-01-31
+102,Prairie Grove Campaign,4,1862-11-01,1862-12-31
+103,Operations against Galveston,4,1862-12-01,1863-01-31
+104,Marmaduke's First Expedition into Missouri,4,1862-12-01,1863-01-31
+105,Marmaduke's Second Expedition into Missouri,4,1863-04-01,1863-05-31
+106,Operations to Control Indian Territory,4,1863-06-01,1863-09-30
+107,Operations against the Dakota in North Dakota,4,1863-07-01,1863-09-30
+108,Quantrill's Raid into Kansas,4,1863-08-01,1863-08-31
+109,Operations to Blockade the Texas Coast,4,1863-09-01,1863-09-30
+110,Advance on Little Rock,4,1863-09-01,1863-10-31
+111,Occupation of Indian Territory North of the Arkansas River,4,1863-10-01,1863-10-31
+112,Operations in the Indian Territory,4,1864-02-01,1864-02-29
+113,Red River Campaign,4,1864-03-01,1864-05-31
+114,Camden Expedition,4,1864-04-01,1864-04-30
+115,Expedition to Lake Village,4,1864-06-01,1864-06-30
+116,Sully's Expedition against the Dakota in Dakota Territory,4,1864-07-01,1864-07-31
+117,Price's Missouri Expedition,4,1864-09-01,1864-10-31
+118,Sand Creek Campaign,4,1864-11-01,1864-11-30
+119,Expeditions from Brazos Santiago,4,1865-05-01,1865-05-31
+120,Expedition from Camp Douglas> Utah Territory> to Cache Valley> Idaho Territory,5,1863-01-01,1863-01-31
