@@ -96,6 +96,4 @@ correction list stops matching the source.
 
 ## Source attribution
 
-TODO: Cite the CWSAC report and record where the battle point and core-area
-geometries came from before publishing. The CWSAC report is a federal
-publication, so it is likely public domain.
+TODO: Cite the CWSAC report and record core area geometry sources.
